@@ -1,37 +1,37 @@
-# Projeto Streamlit — Cadastro de Clientes
+# Sistema de Cadastro de Clientes
 
-> 🇧🇷 Português · 🇺🇸 [English below](#streamlit-project--client-registration)
+[Português](#sistema-de-cadastro-de-clientes) · [English](#client-registration-system)
 
-Aplicação web desenvolvida com [Streamlit](https://streamlit.io) para cadastro de clientes, com interface em abas: **Cadastrar clientes**, **Cliente**, **Editar** e **Deletar**. O formulário coleta nome, email, idade, telefone e profissão, com validação de campos obrigatórios.
+Aplicação web desenvolvida com a biblioteca Streamlit para o cadastro de clientes. A interface é organizada em abas correspondentes às operações de cadastro, consulta, edição e exclusão. O formulário de cadastro coleta nome, endereço de e-mail, idade, telefone e profissão, com validação dos campos obrigatórios.
 
-## ▶️ Como executar
+## Execução
 
 ```bash
 pip install streamlit
 streamlit run app.py
 ```
 
-## 🗂️ Estrutura
+## Estrutura
 
-- `app.py` — interface e fluxo principal
-- `controllers/` — lógica de controle da aplicação
+- `app.py` — interface e fluxo principal da aplicação
+- `controllers/` — lógica de controle
 
 ---
 
-# Streamlit Project — Client Registration
+# Client Registration System
 
-> 🇺🇸 English · 🇧🇷 [Português acima](#projeto-streamlit--cadastro-de-clientes)
+[Português](#sistema-de-cadastro-de-clientes) · [English](#client-registration-system)
 
-Web application built with [Streamlit](https://streamlit.io) for client registration, with a tabbed interface: **Register clients**, **Client**, **Edit** and **Delete**. The form collects name, email, age, phone and profession, with required-field validation.
+Web application developed with the Streamlit library for client registration. The interface is organized into tabs corresponding to the registration, consultation, editing and deletion operations. The registration form collects name, email address, age, telephone number and profession, with validation of required fields.
 
-## ▶️ How to run
+## Running the application
 
 ```bash
 pip install streamlit
 streamlit run app.py
 ```
 
-## 🗂️ Structure
+## Structure
 
-- `app.py` — interface and main flow
-- `controllers/` — application control logic
+- `app.py` — interface and main application flow
+- `controllers/` — control logic
